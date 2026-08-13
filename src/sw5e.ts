@@ -309,6 +309,17 @@ interface DdbBackground {
 export const DDB_SPEED_IS_RE = /(\S+) speed (?:is|of) (\d+)/i
 export const DDB_SPEED_EQUALS_RE = /(\S+) speed equal to your (\S+) speed/i
 
+interface Sw5eCharacter {
+  name: string,
+  attribs: Sw5eAttrib[],
+}
+
+interface Sw5eAttrib {
+  name: string,
+  current: string|number,
+  max: string|number
+}
+
 interface DdbFeat {
   definition: {
     name: string,
